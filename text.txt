@@ -1,0 +1,802 @@
+--1st--
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Institution Examiner Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="nav-brand">[Your Full Name Here]</div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Experienced Financial Institution Examiner | Ensuring Safety & Soundness of Financial Institutions</h1>
+                    <p>A highly analytical and detail-oriented Financial Institution Examiner with over 5 years of experience at the FDIC, specializing in credit risk assessment, regulatory compliance, and the comprehensive evaluation of financial institutions. Proven ability to identify violations, assess operational risks, and contribute to financial stability.</p>
+                    <a href="#contact" class="cta-button">Contact Me</a>
+                </div>
+                <div class="hero-image">
+                    <img src="placeholder-photo.jpg" alt="[Your Full Name Here] - Professional Photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>With over 5 years of dedicated service at the Federal Deposit Insurance Corporation (FDIC) as a Financial Institution Examiner, I bring a robust understanding of financial regulations and a commitment to ensuring the safety and soundness of the institutions I oversee. My experience spans diverse financial entities, allowing me to adapt my analytical approach to various complexities and sizes. I excel at interpreting intricate regulatory frameworks, conducting thorough examinations of financial operations, and fostering collaborative relationships with senior management and boards of directors to address identified concerns.</p>
+            <p>My professional philosophy centers on maintaining financial integrity and promoting stability through diligent oversight and objective assessment. I am passionate about contributing to a secure financial landscape through meticulous examination and clear, actionable communication.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+
+            <div class="job">
+                <h3>Financial Institution Examiner</h3>
+                <p><strong>FDIC, Division of Risk Management Supervision</strong></p>
+                <p><em>[City, State] | January 2010 – Present</em></p>
+                <h4>Core Examination Duties:</h4>
+                <ul>
+                    <li>Collaborated with examination teams to assess the overall safety and soundness of financial institutions, evaluating key areas including asset quality, capital, earnings, management, liquidity, and sensitivity to market risk (CAMELS).</li>
+                    <li>Interpreted and applied complex banking laws, regulations, and supervisory policies to diverse financial environments.</li>
+                    <li>Communicated examination findings and recommendations formally and informally to institution senior management and boards of directors.</li>
+                </ul>
+                <h4>Credit Review:</h4>
+                <ul>
+                    <li>Evaluated the quality and risk of loan portfolios, including extensive review of individual loan files, borrower financial capacity, and collateral assessments.</li>
+                    <li>Classified loans in accordance with established risk rating standards, identifying potential credit weaknesses and impaired loans.</li>
+                    <li>Analyzed various credit types, including commercial loans, participations, and specialized lending areas, assessing compliance with internal policies and regulatory requirements.</li>
+                    <li>Prepared comprehensive formal write-ups detailing findings, identified violations, and recommendations for corrective action.</li>
+                </ul>
+                <h4>Interpersonal/Leadership:</h4>
+                <ul>
+                    <li>Trained and mentored junior examiners, providing guidance on examination procedures and regulatory interpretation.</li>
+                    <li>Facilitated discussions and exit meetings with institution officials, ensuring clarity and understanding of examination outcomes.</li>
+                    <li>Presented findings and conclusions effectively to diverse audiences.</li>
+                </ul>
+                <h4>Significant Assignments:</h4>
+                <ul>
+                    <li>Served as Acting Examiner-in-Charge for multiple examinations, overseeing all aspects of the examination process and team coordination.</li>
+                    <li>Supervised loan review teams for large, complex financial institutions with asset sizes up to $700 million.</li>
+                    <li>Acted as a National Training Instructor for the division, developing and delivering training on critical examination topics and software.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Student Intern, Rural Electric Infrastructure Loan & Loan Guarantee Program</h3>
+                <p><strong>[Company Name - From Resume]</strong></p>
+                <p><em>[City, State] | May 2008 – January 2010</em></p>
+                <ul>
+                    <li>Processed loan and loan guarantee applications, ensuring completeness and adherence to program requirements.</li>
+                    <li>Developed underwriting memos and credit analyses for loan proposals, evaluating borrower financial health and project feasibility.</li>
+                    <li>Performed cash flow analysis and sensitivity testing to assess loan repayment capacity and project viability.</li>
+                    <li>Reviewed financial statements and supporting documentation to ensure compliance with program guidelines and ratio requirements.</li>
+                    <li>Contributed to the successful recommendation and disbursement of over $30 million in loans.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project-item">
+                <h3>Development and Rollout of New Examination Tool Suites (ETS)</h3>
+                <p>Served as a national training instructor for the division-wide implementation of new proprietary loan review and examination software (ETS). Designed and developed original training materials, including presentations and hands-on exercises, to enhance examiners' proficiency and adoption of the new software, contributing to more efficient and standardized examination processes across the FDIC.</p>
+                <div class="skills-used">
+                    <strong>Skills Utilized:</strong> Training, Material Development, Software Implementation, Technical Documentation, Regulatory Software Proficiency.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>University of Maryland, College Park</h3>
+                <p><strong>Bachelor of Science (B.S.) in Finance</strong></p>
+                <p><em>Robert H. Smith School of Business</em></p>
+                <p>Graduated: May 2010</p>
+                <p>GPA: 3.82 (Finance GPA: 3.82)</p>
+                <p>Honors: Dean's Academic Scholar (2010)</p>
+            </div>
+            <div class="education-item">
+                <h3>University of Maryland, College Park</h3>
+                <p><strong>Bachelor of Arts (B.A.) in Government & Politics</strong></p>
+                <p><em>School of Behavioral and Social Sciences</em></p>
+                <p>Graduated: May 2010</p>
+                <p>GPA: cum laude</p>
+                <p>Honors: Dean's Academic Scholar (2010)</p>
+                <p>Award: 2nd Place Team - Wikler Finance Case Competition (2008)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-category">
+                <h3>Core Examination & Analysis</h3>
+                <ul>
+                    <li>Financial Statement Analysis</li>
+                    <li>Credit Review & Risk Assessment</li>
+                    <li>Loan Classification</li>
+                    <li>Underwriting</li>
+                    <li>Regulatory Compliance & Interpretation (Banking Rules & Regulations)</li>
+                    <li>Asset Quality Evaluation</li>
+                    <li>Capital Adequacy Assessment</li>
+                    <li>Earnings Performance Analysis</li>
+                    <li>Budgetary Process Review</li>
+                    <li>Commercial Lending (Mortgages, C&I, Working Capital)</li>
+                    <li>Large Participations & Specialized Lending</li>
+                    <li>Troubled Debt Restructuring Analysis</li>
+                    <li>Impairment Analysis</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <h3>Software & Tools</h3>
+                <ul>
+                    <li>ETS ALERT (FDIC Proprietary Loan Review Software)</li>
+                    <li>MS Office Suite (Expert: Excel, PowerPoint)</li>
+                    <li>SPSS (Basic)</li>
+                    <li>Bloomberg (Basic)</li>
+                    <li>QuickBooks (Basic)</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <h3>Professional & Soft Skills</h3>
+                <ul>
+                    <li>Teamwork & Collaboration</li>
+                    <li>Communication (Formal Presentations, Exit Meetings)</li>
+                    <li>Training & Mentoring</li>
+                    <li>Analytical Skills</li>
+                    <li>Problem-Solving</li>
+                    <li>Attention to Detail</li>
+                    <li>Risk Management</li>
+                    <li>Supervision</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <h3>Certifications</h3>
+                <ul>
+                    <li>FINRA Series 91 (Mar. 2014)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <div class="container">
+            <h2>Achievements & Awards</h2>
+            <div class="achievement-item">
+                <h3>FDIC Safety and Soundness Technical Evaluation STAR Award</h3>
+                <p><em>October 2014</em></p>
+                <p>Recognized for strong teamwork, technical knowledge, and high-quality contributions to a loan review team at a troubled institution, including identifying critical loan downgrades.</p>
+            </div>
+            <div class="achievement-item">
+                <h3>STAR Award</h3>
+                <p><em>July 2015</em></p>
+                <p>Recognized for outstanding performance during the examination of a complex institution under a regulatory enforcement action, including identifying and citing over 170 apparent violations.</p>
+            </div>
+            <div class="achievement-item">
+                <h3>Wikler Finance Case Competition</h3>
+                <p><em>2008</em></p>
+                <p>2nd Place Team</p>
+            </div>
+            <div class="achievement-item">
+                <h3>Dean's Academic Scholar</h3>
+                <p><em>2010</em></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <div class="contact-info">
+                <p>Have questions or want to discuss potential opportunities? Feel free to reach out.</p>
+                <p><strong>Email:</strong> <a href="mailto:your.email@example.com">[Your Email Address Here]</a></p>
+                <p><strong>LinkedIn:</strong> <a href="[Your LinkedIn Profile URL Here]" target="_blank">[Your LinkedIn Profile URL Here]</a></p>
+                <p><strong>Phone:</strong> [Your Phone Number Here]</p>
+            </div>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 [Your Full Name Here]. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
+--1st--
+
+--2nd--
+```css
+/* General Styles */
+:root {
+    --primary-color: #003366; /* Deep Blue */
+    --secondary-color: #0056b3; /* Slightly Brighter Blue */
+    --accent-color: #BF9B30; /* Muted Gold */
+    --light-gray: #f4f4f4;
+    --medium-gray: #ccc;
+    --dark-gray: #333;
+    --white: #fff;
+    --professional-font: 'Open Sans', sans-serif;
+    --heading-font: 'Merriweather', serif; /* Example for headings, can use sans-serif too */
+}
+
+body {
+    font-family: var(--professional-font);
+    line-height: 1.6;
+    color: var(--dark-gray);
+    background-color: var(--white);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--heading-font);
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Header & Navigation */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--white);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: var(--white);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+/* Hero Section */
+#hero {
+    background-color: var(--light-gray);
+    padding: 60px 0;
+    text-align: center;
+}
+
+#hero .hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+#hero .hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+#hero h1 {
+    font-size: 2.8em;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    color: var(--primary-color);
+}
+
+#hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: var(--dark-gray);
+}
+
+#hero .hero-image {
+    flex-shrink: 0;
+}
+
+#hero img {
+    max-width: 300px; /* Adjust as needed */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Section Styles */
+section {
+    padding: 60px 0;
+}
+
+section:nth-of-type(even) {
+    background-color: var(--light-gray);
+}
+
+/* About Section */
+#about .container {
+    max-width: 800px; /* Narrower for better readability of paragraphs */
+}
+
+/* Experience Section */
+.job {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--medium-gray);
+}
+
+.job:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.job h3 {
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+}
+
+.job p em {
+    color: var(--dark-gray);
+    font-style: normal;
+    font-weight: 500;
+}
+
+.job ul {
+    list-style: disc;
+    margin-left: 25px;
+}
+
+.job ul li {
+    margin-bottom: 10px;
+}
+
+/* Projects Section */
+.project-item {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.project-item h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.project-item .skills-used {
+    margin-top: 15px;
+    font-size: 0.95em;
+    color: var(--dark-gray);
+}
+.project-item .skills-used strong {
+    color: var(--primary-color);
+}
+
+
+/* Education Section */
+.education-item {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.education-item h3 {
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+}
+
+.education-item p {
+    margin-bottom: 5px;
+}
+
+.education-item p strong {
+    color: var(--primary-color);
+}
+
+.education-item p em {
+    font-style: normal;
+    font-weight: 500;
+}
+
+
+/* Skills Section */
+.skills-category {
+    margin-bottom: 30px;
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.skills-category h3 {
+    color: var(--secondary-color);
+    margin-top: 0;
+    border-bottom: 1px solid var(--medium-gray);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.skills-category ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-category li {
+    background-color: var(--light-gray);
+    color: var(--dark-gray);
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
+/* Achievements Section */
+.achievement-item {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.achievement-item h3 {
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+}
+
+.achievement-item p {
+    margin-bottom: 5px;
+}
+
+.achievement-item p em {
+    font-style: italic;
+    color: var(--dark-gray);
+    font-weight: 500;
+}
+
+/* Contact Section */
+#contact .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+#contact h2 {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+.contact-info strong {
+    color: var(--primary-color);
+}
+
+
+#contact-form {
+    flex: 2;
+    min-width: 300px;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: calc(100% - 20px); /* Account for padding */
+    padding: 10px;
+    border: 1px solid var(--medium-gray);
+    border-radius: 4px;
+    font-family: var(--professional-font);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#contact-form button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1em;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 15px;
+        width: 100%;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    #hero .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #hero .hero-text {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    #hero h1 {
+        font-size: 2.2em;
+    }
+
+    #hero img {
+        max-width: 200px;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    .job, .education-item, .project-item, .achievement-item, .skills-category {
+        padding: 20px;
+    }
+
+    #contact .container {
+        flex-direction: column;
+    }
+
+    #contact-form, .contact-info {
+        width: 100%;
+        box-sizing: border-box; /* Include padding in width */
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-brand {
+        font-size: 1.5em;
+    }
+
+    #hero h1 {
+        font-size: 1.8em;
+    }
+
+    .cta-button {
+        padding: 10px 20px;
+    }
+
+    .skills-category li {
+        font-size: 0.9em;
+    }
+}
+```
+--2nd--
+
+--3rd--
+```javascript
+document.addEventListener('DOMContentLoaded', function() {
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+
+            if (targetElement) {
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Placeholder for contact form submission handling
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            // In a real application, you would send this data to a server
+            // using fetch() or XMLHttpRequest.
+            alert('Thank you for your message! (Form submission is a placeholder)');
+
+            // Clear form fields after submission
+            contactForm.reset();
+        });
+    }
+
+    // Basic functionality for the placeholder photo
+    const heroImage = document.querySelector('#hero img');
+    if (heroImage && heroImage.getAttribute('src') === 'placeholder-photo.jpg') {
+        heroImage.style.border = '2px dashed var(--medium-gray)';
+        heroImage.style.backgroundColor = 'var(--light-gray)';
+        heroImage.style.color = 'var(--dark-gray)';
+        heroImage.style.display = 'flex';
+        heroImage.style.alignItems = 'center';
+        heroImage.style.justifyContent = 'center';
+        heroImage.style.fontSize = '0.8em';
+        heroImage.style.textAlign = 'center';
+        // Temporary text for placeholder
+        heroImage.textContent = 'Replace with your professional photo';
+        // Remove default img tag for text content to display correctly
+        heroImage.removeAttribute('src');
+        heroImage.style.width = '300px'; // Ensure width is maintained
+        heroImage.style.height = '300px'; // Ensure height is maintained (adjust as needed)
+        heroImage.style.borderRadius = '8px';
+    }
+});
+```
+--3rd--
